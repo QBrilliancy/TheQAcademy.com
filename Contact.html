@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>KREATZ | Contact</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:#f5f7fb;color:#1f2937}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 8%;background:rgba(255,255,255,0.85);backdrop-filter:blur(12px);position:sticky;top:0;border-bottom:1px solid rgba(0,0,0,0.05);z-index:10}
+.logo{font-size:28px;font-weight:700;background:linear-gradient(to right,#6c63ff,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+small{color:#6b7280;font-size:12px}
+.nav-links a{text-decoration:none;margin-left:18px;color:#374151;font-weight:500}
+.nav-links a:hover{color:#6c63ff}
+.hero{text-align:center;padding:70px 10%;background:linear-gradient(135deg,rgba(142,197,252,0.35),rgba(224,195,252,0.45))}
+.hero h1{font-size:3rem;background:linear-gradient(to right,#6c63ff,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
+.hero p{max-width:800px;margin:auto;color:#374151;line-height:1.8}
+.container{padding:70px 10%}
+.form{max-width:700px;margin:auto;background:rgba(255,255,255,0.85);backdrop-filter:blur(10px);padding:25px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,0.05)}
+label{display:block;margin:12px 0 6px;font-weight:500}
+input,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,0.1);outline:none}
+textarea{resize:none}
+.radio{display:flex;gap:15px;align-items:center;margin-top:5px}
+.check{display:flex;align-items:center;gap:8px;margin-top:12px}
+.check input{width:auto}
+.btns{display:flex;gap:10px;margin-top:18px}
+button{padding:10px 16px;border:none;border-radius:25px;cursor:pointer;font-weight:500}
+.submit{background:#6c63ff;color:#fff}
+.reset{background:#eef2ff;color:#6c63ff}
+.submit:hover{background:#3b82f6}
+.reset:hover{background:#6c63ff;color:#fff}
+footer{text-align:center;padding:35px;background:rgba(255,255,255,0.85);border-top:1px solid rgba(0,0,0,0.05);margin-top:60px}
+.ft1{font-weight:600}
+.ft2{color:#6b7280;font-size:13px}
+</style>
+</head>
+<body>
+<nav>
+<div>
+<div class="logo">KREATZ</div>
+<small>by KREATIONZ!</small>
+</div>
+<div class="nav-links">
+<a href="index.html">HOME</a>
+<a href="Books.html">BOOKS</a>
+<a href="Solutions.html">SOLUTIONS</a>
+<a href="Source.html">SOURCES</a>
+<a href="Contact.html">CONTACT</a>
+</div>
+</nav>
+<section class="hero">
+<h1>Contact Us</h1>
+<p>Send your questions, feedback, or suggestions.</p>
+</section>
+<section class="container">
+<form class="form" action="https://formsubmit.co/shuvradatta007@gmail.com" method="POST">
+<label>Username</label>
+<input type="text" name="user" required>
+<label>Email</label>
+<input type="email" name="mail" required>
+<label>Gender</label>
+<div class="radio">
+<label><input type="radio" name="gender" value="male">Male</label>
+<label><input type="radio" name="gender" value="female">Female</label>
+</div>
+<label>Message</label>
+<textarea name="say" rows="4"></textarea>
+<label>Rate</label>
+<input type="range" name="rate">
+<label>Date</label>
+<input type="date" name="date" required>
+<div class="check">
+<input type="checkbox" name="terms" required>
+<label>I agree to <a href=term.html>Terms</a></label>
+</div>
+<div class="btns">
+<button class="submit" type="submit">Submit</button>
+<button class="reset" type="reset">Reset</button>
+</div>
+</form>
+</section>
+<footer>
+<div class="ft1">KREATZ by KREATIONZ!</div>
+<div class="ft2">©2026 All Rights Reserved | Built for Students</div>
+</footer>
+</body>
+</html>
